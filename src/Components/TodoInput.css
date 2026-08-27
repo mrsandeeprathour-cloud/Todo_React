@@ -1,0 +1,33 @@
+.todo-input {
+  display: flex;
+  gap: 5px;
+  width: 50%;
+  margin: 20px auto;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.todo-input input:focus{
+outline: auto;
+}
+
+
+.todo-input button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: blueviolet;
+}
+
+.todo-input button:hover{
+  color: aqua;
+  background-color: black;
+}

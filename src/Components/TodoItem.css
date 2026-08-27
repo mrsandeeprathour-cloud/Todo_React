@@ -1,0 +1,30 @@
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 50%;
+  margin: 10px auto;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.todo-item span {
+  flex: 1;
+  font-size: 22px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.todo-item button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: blueviolet;
+  color: #ddd;
+}
+
+.todo-item .dlt {
+background-color: red;
+color: #ddd;
+}
